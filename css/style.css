@@ -1,0 +1,47 @@
+body {
+   
+    background-image:url("../images/victorias.png");
+    background-size: cover
+}
+h1 {
+    color: rgb(64, 0, 255);
+    border: 3px solid rgb(255, 0, 234);
+    padding: 20px;
+    margin: 50px;
+    height: 200px;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    border: 2px solid purple;
+    border-bottom: 5px dashed cyan;
+    border-radius: 12px;
+    border-radius: 10px 20px;
+;
+}
+
+
+.title {
+    color: #3700ff;
+}
+
+#welcome {
+    color: rgb(0, 238, 255);
+}
+
+.description {
+    color: rgb(0, 255, 170);
+}
+
+.directions {
+    color: rgb(204, 0, 116);
+}
+
+.clickable {
+    color: rgb(249, 4, 102);
+}
+li a{
+    color: inherit;
+}
+ul {
+    display: flex;
+}

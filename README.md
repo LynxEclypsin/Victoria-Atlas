@@ -1,4 +1,4 @@
-# Victoria-Atlas
+# Victoria Atlas
 
 > **A living atlas for a world worth exploring.**  
 > *May your heart be your guiding key to open the doors of this adventure.*
