@@ -109,3 +109,24 @@ li a{
 ul {
     display: flex;
 }
+
+#nocturnia {
+    stroke: white;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 8px #a855f7);
+}
+#luxottica {
+    stroke: white;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 8px #3b82f6);
+}
+#valcara {
+    stroke: white;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 8px #f97316);
+}
+#dawnscathe {
+    stroke: white;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 8px #22c55e);
+}
