@@ -1,15 +1,62 @@
 body {
-   
-    background-image:url("../images/victorias.png");
-    background-size: cover
+    background-image: url("../images/victorias.png");
+    background-size: cover;
+}
+
+.planet-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.planet-display img {
+    width: 50%;
+    height: auto;
+}
+.region-marker.nocturnia {
+    position: absolute;
+    top: 10%;
+    left: 51%; 
+    color: white;
+    background-color: red;
+    font-size: 24px;
+    z-index: 10;
+}
+.region-marker.luxottica {
+    position: absolute;
+    top: 90%;
+    left: 52%;
+    color: white;
+    background-color: blue;
+    font-size: 24px;
+    z-index: 10;
+}
+.region-marker.valcara {
+    position: absolute;
+    top: 60%;
+    left: 37%;
+    color: white;
+    background-color: orange;
+    font-size: 24px;
+    z-index: 10;
+}
+.region-marker.dawnsacthe {
+    position: absolute;
+    top: 60%;
+    left: 65%;
+    color: white;
+    background-color: green;
+    font-size: 24px;
+    z-index: 10;
 }
 h1 {
     color: rgb(64, 0, 255);
     border: 3px solid rgb(255, 0, 234);
     padding: 20px;
-    margin: 50px;
-    height: 200px;
-    width: 100%;
+    margin: 100px;
+    height: 100px;
+    width: 80%;
     max-width: 800px;
     box-sizing: border-box;
     border: 2px solid purple;
